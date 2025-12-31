@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ffcc00">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy New Year 🎉</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+</head>
+<body>
+
+  <canvas id="fireworks"></canvas>
+
+<div class="container">
+<div id="rose-container"></div>
+
+  <input type="text" id="nameInput" placeholder="SAVI" />
+
+  <div id="countdown">3</div>
+
+  <h1 id="title"></h1>
+
+  <div class="controls">
+    <button onclick="toggleMusic()">🔊 Music</button>
+    <button onclick="shareWhatsApp()">📤 WhatsApp</button>
+  </div>
+
+  <div class="snow"></div>
+</div>
+
+<!-- 🎵 BACKGROUND MUSIC (DIRECT LINK – NO DOWNLOAD NEEDED) -->
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2025/12/26/audio_d4db64fe81.mp3?filename=new-year-celebration-457007.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
